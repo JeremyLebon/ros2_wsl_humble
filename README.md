@@ -1,15 +1,18 @@
-# Docker-ROS2
+# ROS2 - WSL
 
 ## What is this?
 
-* A Docker container for ROS2 and Gazebo.
+* A Docker container for ROS2 and Gazebo that can be run on Windows PC via WSL.
 * GUI is enabled if WSLg is installed.
+* External communication via DDS is possible
 
 
 ## Prerequisites
 
-* docker, docker-compose
-* (Optional) WSLg
+* Installation of WSL
+* Installation of docker inside in WSL 
+
+
 
 
 ## Getting started
